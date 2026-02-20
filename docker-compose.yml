@@ -1,0 +1,7 @@
+services:
+  github-repo-bot:
+    build: .
+    container_name: github-repo-bot
+    restart: always
+    env_file:
+      - .env
